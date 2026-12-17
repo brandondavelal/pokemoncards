@@ -88,7 +88,7 @@ var GALLERY_DATA = [
     "name": "Umbreon",
     "set": "Neo Discovery",
     "cardNumber": "13",
-    "priceCents": 46168,
+    "priceCents": 46130,
     "graded": true,
     "grade": "6",
     "gradingCompany": "PSA",
