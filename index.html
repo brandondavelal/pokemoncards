@@ -601,34 +601,65 @@ function esc(s) { return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;'
 
 function money(cents) { return '$' + (Number(cents||0) / 100).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }
 
-// real-world Pokemon TCG set release order, oldest first. "Deck Exclusives" and "WoTC
-// Promo" are bundled with the Base Set era they actually shipped alongside; "Miscellaneous
-// Cards & Products" spans multiple eras (it's Collectr's catch-all bucket) so it's placed
-// by its more prominent member card rather than any single true release date.
-var SET_ORDER = [
-  'Base Set (1st Edition & Shadowless)',
-  'Base Set (Unlimited)',
-  'Deck Exclusives',
-  'WoTC Promo',
-  'Jungle',
-  'Jungle (No Symbol)',
-  'Fossil',
-  'Base Set 2',
-  'Team Rocket',
-  'Gym Challenge',
-  'Neo Genesis',
-  'Neo Discovery',
-  'Neo Revelation',
-  'Miscellaneous Cards & Products',
-  'Hidden Fates',
-  'Astral Radiance Trainer Gallery',
-  'Glory of Team Rocket',
-  'Terastal Festival ex',
-  'Scarlet & Violet Promo',
-  'SV: 151',
-  'Mega Evolution Promos',
-  "McDonald's Promo (2025)"
-].reduce(function(map, name, i) { map[name] = i; return map; }, {});
+// Release dates (YYYY-MM), used by the "Set" sorts, which follow REAL release date, never the
+// order cards were added to the collection. English release dates, except sets that only
+// exist in Japan (Japanese CD Promo, Terastal Festival ex, Glory of Team Rocket, McDonald's
+// M-P promo), which use their Japanese release. Promo "series" buckets use the month the
+// series began. A set missing from here sorts as newest and logs a console warning; the
+// scraper also logs unknown sets after each run (scripts/logs/scrape.log) — look the set up
+// and add it here when that happens.
+var SET_RELEASE = {
+  'Japanese CD Promo': '1998-10',
+  'Base Set (1st Edition & Shadowless)': '1999-01',
+  'Deck Exclusives': '1999-01',          // 1st Edition Base Set theme-deck exclusives
+  'Base Set (Unlimited)': '1999-02',
+  'Jungle': '1999-06',
+  'Jungle (No Symbol)': '1999-06',
+  'WoTC Promo': '1999-07',               // Wizards Black Star Promos, Jul 1999 – Mar 2003
+  'Fossil': '1999-10',
+  'Base Set 2': '2000-02',
+  'Team Rocket': '2000-04',
+  'Gym Challenge': '2000-10',
+  'Neo Genesis': '2000-12',
+  'Neo Discovery': '2001-06',
+  'Neo Revelation': '2001-09',
+  'HeartGold SoulSilver': '2010-02',
+  'Hidden Fates': '2019-08',
+  'Celebrations': '2021-10',
+  'Astral Radiance Trainer Gallery': '2022-05',
+  'Scarlet & Violet Promo': '2023-01',   // SVP promos began with Paldea Collection, Jan 2023
+  'SV: 151': '2023-09',
+  'Terastal Festival ex': '2024-12',
+  'Glory of Team Rocket': '2025-04',
+  "McDonald's Promo (2025)": '2025-08',
+  'Mega Evolution Promos': '2025-09',
+  'Chaos Rising': '2026-05',
+  '30th Celebration': '2026-09',
+  '30th Celebration: Classic Collection': '2026-09',
+  'Delta Reign': '2026-11'
+};
+// "Miscellaneous Cards & Products" is Collectr's catch-all for cards from many different
+// sets/products, so those cards are dated individually by Collectr product id.
+var CARD_RELEASE = {
+  '108589': '2000-07',   // Ancient Mew (Pokemon The Movie 2000 giveaway)
+  '517558': '2023-09',   // Bulbasaur, Best Buy 151 exclusive
+  '531251': '2023-09',   // Charmander, EB Games 151 exclusive
+  '519481': '2023-09',   // Mew ex 151 Metal Card (151 Ultra-Premium Collection)
+  '599656': '2024-11'    // Pikachu Cosmo Holo 051/162 (Temporal Forces, Fall 2024 Collector Chest)
+};
+function setRank(card) {
+  if (CARD_RELEASE.hasOwnProperty(card.id)) return CARD_RELEASE[card.id];
+  if (SET_RELEASE.hasOwnProperty(card.set)) return SET_RELEASE[card.set];
+  if (window.console) console.warn('No release date for set "' + card.set + '" — add it to SET_RELEASE');
+  return '9999-99';
+}
+// by release date; same-date cards stay grouped by set, then card number
+function cmpSet(a, b) {
+  var ra = setRank(a), rb = setRank(b);
+  if (ra !== rb) return ra < rb ? -1 : 1;
+  var sa = String(a.set||''), sb = String(b.set||'');
+  return sa === sb ? 0 : sa < sb ? -1 : 1;
+}
 
 function cardNum(s) { var m = /\d+/.exec(String(s||'')); return m ? parseInt(m[0], 10) : 0; }
 
@@ -637,16 +668,8 @@ var SORTERS = {
   'price-asc': function(a, b) { return (a.priceCents||0) - (b.priceCents||0); },
   'name-asc': function(a, b) { return String(a.name||'').localeCompare(String(b.name||'')); },
   'name-desc': function(a, b) { return String(b.name||'').localeCompare(String(a.name||'')); },
-  'set-asc': function(a, b) {
-    var oa = SET_ORDER.hasOwnProperty(a.set) ? SET_ORDER[a.set] : 999;
-    var ob = SET_ORDER.hasOwnProperty(b.set) ? SET_ORDER[b.set] : 999;
-    return oa !== ob ? oa - ob : cardNum(a.cardNumber) - cardNum(b.cardNumber);
-  },
-  'set-desc': function(a, b) {
-    var oa = SET_ORDER.hasOwnProperty(a.set) ? SET_ORDER[a.set] : 999;
-    var ob = SET_ORDER.hasOwnProperty(b.set) ? SET_ORDER[b.set] : 999;
-    return oa !== ob ? ob - oa : cardNum(a.cardNumber) - cardNum(b.cardNumber);
-  }
+  'set-asc': function(a, b) { return cmpSet(a, b) || cardNum(a.cardNumber) - cardNum(b.cardNumber); },
+  'set-desc': function(a, b) { return cmpSet(b, a) || cardNum(a.cardNumber) - cardNum(b.cardNumber); }
 };
 var currentSort = 'price-desc';
 

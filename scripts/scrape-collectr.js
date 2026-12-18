@@ -170,6 +170,7 @@ async function scrapeAll() {
     fs.writeFileSync(dataJsPath, "var GALLERY_DATA = " + JSON.stringify(cards, null, 2) + ";\n");
     log(`${handle}: wrote ${cards.length} cards to ${path.relative(REPO_ROOT, dataJsPath)}`);
     changedPaths.push(path.relative(REPO_ROOT, dataJsPath));
+    checkReleaseDates(cards, handle);
   }
 
   await browser.close();
@@ -179,6 +180,28 @@ async function scrapeAll() {
     pushChanges(changedPaths);
   } else {
     log("AUTO_PUSH is off — data.js/images updated locally only, not pushed to GitHub.");
+  }
+}
+
+// index.html's SET_RELEASE / CARD_RELEASE tables drive the "Set" sorts. Any set (or
+// Miscellaneous-bucket card) not listed there sorts as "newest", so flag it loudly: the
+// set needs to be looked up and added (see CLAUDE.md). Runs unattended, so it only logs.
+function checkReleaseDates(cards, handle) {
+  try {
+    const html = fs.readFileSync(path.join(REPO_ROOT, "index.html"), "utf8");
+    const block = (name) => {
+      const m = new RegExp("var " + name + " = \\{([\\s\\S]*?)\\n\\};").exec(html);
+      return m ? m[1] : "";
+    };
+    const sets = new Set([...block("SET_RELEASE").matchAll(/^\s*(['"])(.+?)\1\s*:/gm)].map((m) => m[2]));
+    const ids = new Set([...block("CARD_RELEASE").matchAll(/^\s*['"](\d+)['"]\s*:/gm)].map((m) => m[1]));
+    const MISC = "Miscellaneous Cards & Products";
+    const unknownSets = [...new Set(cards.filter((c) => c.set !== MISC && !sets.has(c.set)).map((c) => c.set))];
+    const unknownMisc = cards.filter((c) => c.set === MISC && !ids.has(String(c.id)));
+    unknownSets.forEach((n) => log(`${handle}: UNKNOWN SET "${n}" has no release date in index.html SET_RELEASE — look it up and add it`));
+    unknownMisc.forEach((c) => log(`${handle}: UNDATED MISC CARD ${c.id} "${c.name}" has no entry in index.html CARD_RELEASE — look up its release and add it`));
+  } catch (e) {
+    log("release-date check failed:", e.message);
   }
 }
 
