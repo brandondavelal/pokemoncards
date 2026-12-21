@@ -4,7 +4,7 @@ var GALLERY_DATA = [
     "name": "Charizard",
     "set": "Base Set (Unlimited)",
     "cardNumber": "4",
-    "priceCents": 53761,
+    "priceCents": 47850,
     "graded": true,
     "grade": "6",
     "gradingCompany": "PSA",
@@ -32,7 +32,7 @@ var GALLERY_DATA = [
     "name": "Snorlax",
     "set": "Jungle",
     "cardNumber": "11",
-    "priceCents": 19284,
+    "priceCents": 19104,
     "graded": false,
     "grade": "",
     "gradingCompany": "",
@@ -46,7 +46,7 @@ var GALLERY_DATA = [
     "name": "Dragonite",
     "set": "Fossil",
     "cardNumber": "4",
-    "priceCents": 19055,
+    "priceCents": 18970,
     "graded": false,
     "grade": "",
     "gradingCompany": "",
@@ -102,7 +102,7 @@ var GALLERY_DATA = [
     "name": "Mew (9)",
     "set": "WoTC Promo",
     "cardNumber": "09/53",
-    "priceCents": 15197,
+    "priceCents": 14805,
     "graded": false,
     "grade": "",
     "gradingCompany": "",
@@ -126,6 +126,20 @@ var GALLERY_DATA = [
     "status": "Public"
   },
   {
+    "id": "42360",
+    "name": "Blastoise",
+    "set": "Base Set (Unlimited)",
+    "cardNumber": "2",
+    "priceCents": 13925,
+    "graded": true,
+    "grade": "6",
+    "gradingCompany": "PSA",
+    "images": [
+      "../../images/pokemon/42360.jpg"
+    ],
+    "status": "Public"
+  },
+  {
     "id": "106518",
     "name": "Articuno",
     "set": "Fossil",
@@ -136,20 +150,6 @@ var GALLERY_DATA = [
     "gradingCompany": "TAG",
     "images": [
       "../../images/pokemon/106518.webp"
-    ],
-    "status": "Public"
-  },
-  {
-    "id": "42360",
-    "name": "Blastoise",
-    "set": "Base Set (Unlimited)",
-    "cardNumber": "2",
-    "priceCents": 13643,
-    "graded": true,
-    "grade": "6",
-    "gradingCompany": "PSA",
-    "images": [
-      "../../images/pokemon/42360.jpg"
     ],
     "status": "Public"
   },
@@ -186,7 +186,7 @@ var GALLERY_DATA = [
     "name": "Jolteon",
     "set": "Jungle",
     "cardNumber": "4",
-    "priceCents": 10820,
+    "priceCents": 10808,
     "graded": false,
     "grade": "",
     "gradingCompany": "",
@@ -200,7 +200,7 @@ var GALLERY_DATA = [
     "name": "Raikou ex",
     "set": "Delta Reign",
     "cardNumber": "136/103",
-    "priceCents": 9532,
+    "priceCents": 9405,
     "graded": false,
     "grade": "",
     "gradingCompany": "",
@@ -256,7 +256,7 @@ var GALLERY_DATA = [
     "name": "Raichu",
     "set": "Base Set (Unlimited)",
     "cardNumber": "14",
-    "priceCents": 7157,
+    "priceCents": 7146,
     "graded": false,
     "grade": "",
     "gradingCompany": "",
@@ -270,7 +270,7 @@ var GALLERY_DATA = [
     "name": "Moltres (12)",
     "set": "Fossil",
     "cardNumber": "12",
-    "priceCents": 6782,
+    "priceCents": 6358,
     "graded": false,
     "grade": "",
     "gradingCompany": "",
@@ -284,7 +284,7 @@ var GALLERY_DATA = [
     "name": "Vaporeon",
     "set": "Jungle",
     "cardNumber": "12",
-    "priceCents": 5997,
+    "priceCents": 5960,
     "graded": false,
     "grade": "",
     "gradingCompany": "",
@@ -308,30 +308,30 @@ var GALLERY_DATA = [
     "status": "Public"
   },
   {
-    "id": "45121",
-    "name": "Scyther",
-    "set": "Jungle",
-    "cardNumber": "10",
-    "priceCents": 5804,
-    "graded": false,
-    "grade": "",
-    "gradingCompany": "",
-    "images": [
-      "../../images/pokemon/45121.webp"
-    ],
-    "status": "Public"
-  },
-  {
     "id": "44423",
     "name": "Raichu (14)",
     "set": "Fossil",
     "cardNumber": "14",
-    "priceCents": 5657,
+    "priceCents": 5794,
     "graded": false,
     "grade": "",
     "gradingCompany": "",
     "images": [
       "../../images/pokemon/44423.webp"
+    ],
+    "status": "Public"
+  },
+  {
+    "id": "45121",
+    "name": "Scyther",
+    "set": "Jungle",
+    "cardNumber": "10",
+    "priceCents": 5705,
+    "graded": false,
+    "grade": "",
+    "gradingCompany": "",
+    "images": [
+      "../../images/pokemon/45121.webp"
     ],
     "status": "Public"
   },
@@ -364,11 +364,25 @@ var GALLERY_DATA = [
     "status": "Public"
   },
   {
+    "id": "197728",
+    "name": "Moltres & Zapdos & Articuno GX (Secret)",
+    "set": "Hidden Fates",
+    "cardNumber": "69/68",
+    "priceCents": 5301,
+    "graded": true,
+    "grade": "9",
+    "gradingCompany": "PSA",
+    "images": [
+      "../../images/pokemon/197728.jpg"
+    ],
+    "status": "Public"
+  },
+  {
     "id": "42404",
     "name": "Gyarados",
     "set": "Base Set (Unlimited)",
     "cardNumber": "6",
-    "priceCents": 4999,
+    "priceCents": 5255,
     "graded": false,
     "grade": "",
     "gradingCompany": "",
@@ -406,25 +420,11 @@ var GALLERY_DATA = [
     "status": "Public"
   },
   {
-    "id": "197728",
-    "name": "Moltres & Zapdos & Articuno GX (Secret)",
-    "set": "Hidden Fates",
-    "cardNumber": "69/68",
-    "priceCents": 4763,
-    "graded": true,
-    "grade": "9",
-    "gradingCompany": "PSA",
-    "images": [
-      "../../images/pokemon/197728.jpg"
-    ],
-    "status": "Public"
-  },
-  {
     "id": "106519",
     "name": "Ditto",
     "set": "Fossil",
     "cardNumber": "3",
-    "priceCents": 4719,
+    "priceCents": 4703,
     "graded": false,
     "grade": "",
     "gradingCompany": "",
@@ -438,7 +438,7 @@ var GALLERY_DATA = [
     "name": "Nidoking",
     "set": "Base Set (Unlimited)",
     "cardNumber": "11",
-    "priceCents": 4634,
+    "priceCents": 4643,
     "graded": false,
     "grade": "",
     "gradingCompany": "",
@@ -452,7 +452,7 @@ var GALLERY_DATA = [
     "name": "Chansey",
     "set": "Base Set (Unlimited)",
     "cardNumber": "3",
-    "priceCents": 4585,
+    "priceCents": 4565,
     "graded": false,
     "grade": "",
     "gradingCompany": "",
@@ -462,30 +462,30 @@ var GALLERY_DATA = [
     "status": "Public"
   },
   {
-    "id": "106525",
-    "name": "Kabutops",
-    "set": "Fossil",
-    "cardNumber": "9",
-    "priceCents": 4519,
-    "graded": false,
-    "grade": "",
-    "gradingCompany": "",
-    "images": [
-      "../../images/pokemon/106525.webp"
-    ],
-    "status": "Public"
-  },
-  {
     "id": "717610",
     "name": "Gengar ex",
     "set": "30th Celebration",
     "cardNumber": "154/128",
-    "priceCents": 4435,
+    "priceCents": 4520,
     "graded": false,
     "grade": "",
     "gradingCompany": "",
     "images": [
       "../../images/pokemon/717610.jpg"
+    ],
+    "status": "Public"
+  },
+  {
+    "id": "106525",
+    "name": "Kabutops",
+    "set": "Fossil",
+    "cardNumber": "9",
+    "priceCents": 4475,
+    "graded": false,
+    "grade": "",
+    "gradingCompany": "",
+    "images": [
+      "../../images/pokemon/106525.webp"
     ],
     "status": "Public"
   },
@@ -508,7 +508,7 @@ var GALLERY_DATA = [
     "name": "Zapdos (15)",
     "set": "Fossil",
     "cardNumber": "15",
-    "priceCents": 4270,
+    "priceCents": 4289,
     "graded": false,
     "grade": "",
     "gradingCompany": "",
@@ -550,7 +550,7 @@ var GALLERY_DATA = [
     "name": "Nidoqueen",
     "set": "Jungle",
     "cardNumber": "7",
-    "priceCents": 3966,
+    "priceCents": 3975,
     "graded": false,
     "grade": "",
     "gradingCompany": "",
@@ -564,7 +564,7 @@ var GALLERY_DATA = [
     "name": "Hitmonlee",
     "set": "Fossil",
     "cardNumber": "7",
-    "priceCents": 3795,
+    "priceCents": 3774,
     "graded": false,
     "grade": "",
     "gradingCompany": "",
@@ -578,7 +578,7 @@ var GALLERY_DATA = [
     "name": "Aerodactyl",
     "set": "Fossil",
     "cardNumber": "1",
-    "priceCents": 3757,
+    "priceCents": 3740,
     "graded": false,
     "grade": "",
     "gradingCompany": "",
@@ -602,20 +602,6 @@ var GALLERY_DATA = [
     "status": "Public"
   },
   {
-    "id": "42352",
-    "name": "Ninetales",
-    "set": "Base Set (Unlimited)",
-    "cardNumber": "12",
-    "priceCents": 3566,
-    "graded": false,
-    "grade": "",
-    "gradingCompany": "",
-    "images": [
-      "../../images/pokemon/42352.jpg"
-    ],
-    "status": "Public"
-  },
-  {
     "id": "87417",
     "name": "Mewtwo (14)",
     "set": "WoTC Promo",
@@ -630,11 +616,25 @@ var GALLERY_DATA = [
     "status": "Public"
   },
   {
+    "id": "42352",
+    "name": "Ninetales",
+    "set": "Base Set (Unlimited)",
+    "cardNumber": "12",
+    "priceCents": 3501,
+    "graded": false,
+    "grade": "",
+    "gradingCompany": "",
+    "images": [
+      "../../images/pokemon/42352.jpg"
+    ],
+    "status": "Public"
+  },
+  {
     "id": "106524",
     "name": "Hypno",
     "set": "Fossil",
     "cardNumber": "8",
-    "priceCents": 3511,
+    "priceCents": 3487,
     "graded": false,
     "grade": "",
     "gradingCompany": "",
@@ -676,7 +676,7 @@ var GALLERY_DATA = [
     "name": "Venomoth",
     "set": "Jungle",
     "cardNumber": "13",
-    "priceCents": 3414,
+    "priceCents": 3430,
     "graded": false,
     "grade": "",
     "gradingCompany": "",
@@ -690,7 +690,7 @@ var GALLERY_DATA = [
     "name": "Vileplume",
     "set": "Jungle",
     "cardNumber": "15",
-    "priceCents": 3339,
+    "priceCents": 3333,
     "graded": false,
     "grade": "",
     "gradingCompany": "",
@@ -718,26 +718,12 @@ var GALLERY_DATA = [
     "name": "Magneton",
     "set": "Base Set (Unlimited)",
     "cardNumber": "9",
-    "priceCents": 3072,
+    "priceCents": 3041,
     "graded": false,
     "grade": "",
     "gradingCompany": "",
     "images": [
       "../../images/pokemon/42433.jpg"
-    ],
-    "status": "Public"
-  },
-  {
-    "id": "45128",
-    "name": "Electrode",
-    "set": "Jungle",
-    "cardNumber": "2",
-    "priceCents": 2837,
-    "graded": false,
-    "grade": "",
-    "gradingCompany": "",
-    "images": [
-      "../../images/pokemon/45128.webp"
     ],
     "status": "Public"
   },
@@ -770,6 +756,34 @@ var GALLERY_DATA = [
     "status": "Public"
   },
   {
+    "id": "45128",
+    "name": "Electrode",
+    "set": "Jungle",
+    "cardNumber": "2",
+    "priceCents": 2799,
+    "graded": false,
+    "grade": "",
+    "gradingCompany": "",
+    "images": [
+      "../../images/pokemon/45128.webp"
+    ],
+    "status": "Public"
+  },
+  {
+    "id": "42415",
+    "name": "Hitmonchan",
+    "set": "Base Set (Unlimited)",
+    "cardNumber": "7",
+    "priceCents": 2692,
+    "graded": false,
+    "grade": "",
+    "gradingCompany": "",
+    "images": [
+      "../../images/pokemon/42415.jpg"
+    ],
+    "status": "Public"
+  },
+  {
     "id": "42425",
     "name": "Machamp",
     "set": "Deck Exclusives",
@@ -784,25 +798,11 @@ var GALLERY_DATA = [
     "status": "Public"
   },
   {
-    "id": "42415",
-    "name": "Hitmonchan",
-    "set": "Base Set (Unlimited)",
-    "cardNumber": "7",
-    "priceCents": 2412,
-    "graded": false,
-    "grade": "",
-    "gradingCompany": "",
-    "images": [
-      "../../images/pokemon/42415.jpg"
-    ],
-    "status": "Public"
-  },
-  {
     "id": "42463",
     "name": "Wigglytuff",
     "set": "Base Set 2",
     "cardNumber": "19",
-    "priceCents": 2318,
+    "priceCents": 2308,
     "graded": false,
     "grade": "",
     "gradingCompany": "",
@@ -816,7 +816,7 @@ var GALLERY_DATA = [
     "name": "Pikachu",
     "set": "McDonald's Promo (2025)",
     "cardNumber": "020/M-P",
-    "priceCents": 2162,
+    "priceCents": 2290,
     "graded": false,
     "grade": "",
     "gradingCompany": "",
@@ -826,30 +826,30 @@ var GALLERY_DATA = [
     "status": "Public"
   },
   {
-    "id": "684463",
-    "name": "Squirtle",
-    "set": "Mega Evolution Promos",
-    "cardNumber": "039",
-    "priceCents": 2132,
-    "graded": false,
-    "grade": "",
-    "gradingCompany": "",
-    "images": [
-      "../../images/pokemon/684463.jpg"
-    ],
-    "status": "Public"
-  },
-  {
     "id": "684462",
     "name": "Charmander",
     "set": "Mega Evolution Promos",
     "cardNumber": "038",
-    "priceCents": 2120,
+    "priceCents": 2171,
     "graded": false,
     "grade": "",
     "gradingCompany": "",
     "images": [
       "../../images/pokemon/684462.jpg"
+    ],
+    "status": "Public"
+  },
+  {
+    "id": "684463",
+    "name": "Squirtle",
+    "set": "Mega Evolution Promos",
+    "cardNumber": "039",
+    "priceCents": 2151,
+    "graded": false,
+    "grade": "",
+    "gradingCompany": "",
+    "images": [
+      "../../images/pokemon/684463.jpg"
     ],
     "status": "Public"
   },
@@ -872,7 +872,7 @@ var GALLERY_DATA = [
     "name": "Bulbasaur",
     "set": "Mega Evolution Promos",
     "cardNumber": "037",
-    "priceCents": 1814,
+    "priceCents": 1892,
     "graded": false,
     "grade": "",
     "gradingCompany": "",
@@ -886,7 +886,7 @@ var GALLERY_DATA = [
     "name": "Rayquaza EX",
     "set": "30th Celebration: Classic Collection",
     "cardNumber": "85/124",
-    "priceCents": 1270,
+    "priceCents": 1290,
     "graded": false,
     "grade": "",
     "gradingCompany": "",
@@ -910,25 +910,11 @@ var GALLERY_DATA = [
     "status": "Public"
   },
   {
-    "id": "716204",
-    "name": "M Gardevoir EX",
-    "set": "30th Celebration: Classic Collection",
-    "cardNumber": "106/160",
-    "priceCents": 649,
-    "graded": false,
-    "grade": "",
-    "gradingCompany": "",
-    "images": [
-      "../../images/pokemon/716204.jpg"
-    ],
-    "status": "Public"
-  },
-  {
     "id": "272476",
     "name": "Gardevoir",
     "set": "Astral Radiance Trainer Gallery",
     "cardNumber": "TG05/TG30",
-    "priceCents": 598,
+    "priceCents": 601,
     "graded": false,
     "grade": "",
     "gradingCompany": "",
@@ -938,11 +924,25 @@ var GALLERY_DATA = [
     "status": "Public"
   },
   {
+    "id": "716204",
+    "name": "M Gardevoir EX",
+    "set": "30th Celebration: Classic Collection",
+    "cardNumber": "106/160",
+    "priceCents": 601,
+    "graded": false,
+    "grade": "",
+    "gradingCompany": "",
+    "images": [
+      "../../images/pokemon/716204.jpg"
+    ],
+    "status": "Public"
+  },
+  {
     "id": "250305",
     "name": "Flying Pikachu VMAX",
     "set": "Celebrations",
     "cardNumber": "007/025",
-    "priceCents": 494,
+    "priceCents": 530,
     "graded": false,
     "grade": "",
     "gradingCompany": "",
@@ -952,25 +952,11 @@ var GALLERY_DATA = [
     "status": "Public"
   },
   {
-    "id": "716228",
-    "name": "Maushold",
-    "set": "30th Celebration",
-    "cardNumber": "146/128",
-    "priceCents": 478,
-    "graded": false,
-    "grade": "",
-    "gradingCompany": "",
-    "images": [
-      "../../images/pokemon/716228.jpg"
-    ],
-    "status": "Public"
-  },
-  {
     "id": "709975",
     "name": "Sprigatito - 061",
     "set": "Mega Evolution Promos",
     "cardNumber": "061",
-    "priceCents": 459,
+    "priceCents": 499,
     "graded": false,
     "grade": "",
     "gradingCompany": "",
@@ -984,7 +970,7 @@ var GALLERY_DATA = [
     "name": "Zacian V",
     "set": "30th Celebration: Classic Collection",
     "cardNumber": "138/202",
-    "priceCents": 426,
+    "priceCents": 438,
     "graded": false,
     "grade": "",
     "gradingCompany": "",
@@ -998,7 +984,7 @@ var GALLERY_DATA = [
     "name": "Oshawott",
     "set": "Mega Evolution Promos",
     "cardNumber": "051",
-    "priceCents": 415,
+    "priceCents": 421,
     "graded": false,
     "grade": "",
     "gradingCompany": "",
@@ -1008,16 +994,16 @@ var GALLERY_DATA = [
     "status": "Public"
   },
   {
-    "id": "726566",
-    "name": "Azurill",
-    "set": "Delta Reign",
-    "cardNumber": "115/103",
-    "priceCents": 397,
+    "id": "716228",
+    "name": "Maushold",
+    "set": "30th Celebration",
+    "cardNumber": "146/128",
+    "priceCents": 414,
     "graded": false,
     "grade": "",
     "gradingCompany": "",
     "images": [
-      "../../images/pokemon/726566.jpg"
+      "../../images/pokemon/716228.jpg"
     ],
     "status": "Public"
   },
@@ -1026,7 +1012,7 @@ var GALLERY_DATA = [
     "name": "Slowbro",
     "set": "Pitch Black",
     "cardNumber": "090/084",
-    "priceCents": 364,
+    "priceCents": 389,
     "graded": false,
     "grade": "",
     "gradingCompany": "",
@@ -1036,11 +1022,25 @@ var GALLERY_DATA = [
     "status": "Public"
   },
   {
+    "id": "726566",
+    "name": "Azurill",
+    "set": "Delta Reign",
+    "cardNumber": "115/103",
+    "priceCents": 372,
+    "graded": false,
+    "grade": "",
+    "gradingCompany": "",
+    "images": [
+      "../../images/pokemon/726566.jpg"
+    ],
+    "status": "Public"
+  },
+  {
     "id": "693446",
     "name": "Ampharos",
     "set": "Chaos Rising",
     "cardNumber": "090/086",
-    "priceCents": 328,
+    "priceCents": 335,
     "graded": false,
     "grade": "",
     "gradingCompany": "",
@@ -1050,25 +1050,11 @@ var GALLERY_DATA = [
     "status": "Public"
   },
   {
-    "id": "709974",
-    "name": "Froakie - 060",
-    "set": "Mega Evolution Promos",
-    "cardNumber": "060",
-    "priceCents": 307,
-    "graded": false,
-    "grade": "",
-    "gradingCompany": "",
-    "images": [
-      "../../images/pokemon/709974.jpg"
-    ],
-    "status": "Public"
-  },
-  {
     "id": "699873",
     "name": "Snivy",
     "set": "Mega Evolution Promos",
     "cardNumber": "049",
-    "priceCents": 295,
+    "priceCents": 332,
     "graded": false,
     "grade": "",
     "gradingCompany": "",
@@ -1078,11 +1064,25 @@ var GALLERY_DATA = [
     "status": "Public"
   },
   {
+    "id": "709974",
+    "name": "Froakie - 060",
+    "set": "Mega Evolution Promos",
+    "cardNumber": "060",
+    "priceCents": 286,
+    "graded": false,
+    "grade": "",
+    "gradingCompany": "",
+    "images": [
+      "../../images/pokemon/709974.jpg"
+    ],
+    "status": "Public"
+  },
+  {
     "id": "699874",
     "name": "Tepig",
     "set": "Mega Evolution Promos",
     "cardNumber": "050",
-    "priceCents": 289,
+    "priceCents": 282,
     "graded": false,
     "grade": "",
     "gradingCompany": "",
@@ -1096,7 +1096,7 @@ var GALLERY_DATA = [
     "name": "Surfing Beach",
     "set": "Chaos Rising",
     "cardNumber": "114/086",
-    "priceCents": 268,
+    "priceCents": 256,
     "graded": false,
     "grade": "",
     "gradingCompany": "",
@@ -1106,39 +1106,11 @@ var GALLERY_DATA = [
     "status": "Public"
   },
   {
-    "id": "712944",
-    "name": "Pikachu",
-    "set": "30th Celebration",
-    "cardNumber": "040/128",
-    "priceCents": 232,
-    "graded": false,
-    "grade": "",
-    "gradingCompany": "",
-    "images": [
-      "../../images/pokemon/712944.jpg"
-    ],
-    "status": "Public"
-  },
-  {
-    "id": "716219",
-    "name": "Moltres",
-    "set": "30th Celebration",
-    "cardNumber": "130/128",
-    "priceCents": 228,
-    "graded": false,
-    "grade": "",
-    "gradingCompany": "",
-    "images": [
-      "../../images/pokemon/716219.jpg"
-    ],
-    "status": "Public"
-  },
-  {
     "id": "709973",
     "name": "Fennekin - 059",
     "set": "Mega Evolution Promos",
     "cardNumber": "059",
-    "priceCents": 217,
+    "priceCents": 223,
     "graded": false,
     "grade": "",
     "gradingCompany": "",
@@ -1162,11 +1134,39 @@ var GALLERY_DATA = [
     "status": "Public"
   },
   {
+    "id": "716219",
+    "name": "Moltres",
+    "set": "30th Celebration",
+    "cardNumber": "130/128",
+    "priceCents": 216,
+    "graded": false,
+    "grade": "",
+    "gradingCompany": "",
+    "images": [
+      "../../images/pokemon/716219.jpg"
+    ],
+    "status": "Public"
+  },
+  {
+    "id": "712944",
+    "name": "Pikachu",
+    "set": "30th Celebration",
+    "cardNumber": "040/128",
+    "priceCents": 213,
+    "graded": false,
+    "grade": "",
+    "gradingCompany": "",
+    "images": [
+      "../../images/pokemon/712944.jpg"
+    ],
+    "status": "Public"
+  },
+  {
     "id": "599656",
     "name": "Pikachu (Cosmo Holo)",
     "set": "Miscellaneous Cards & Products",
     "cardNumber": "051/162",
-    "priceCents": 190,
+    "priceCents": 194,
     "graded": false,
     "grade": "",
     "gradingCompany": "",
@@ -1180,7 +1180,7 @@ var GALLERY_DATA = [
     "name": "Drifloon",
     "set": "30th Celebration",
     "cardNumber": "136/128",
-    "priceCents": 128,
+    "priceCents": 117,
     "graded": false,
     "grade": "",
     "gradingCompany": "",
@@ -1204,25 +1204,11 @@ var GALLERY_DATA = [
     "status": "Public"
   },
   {
-    "id": "717621",
-    "name": "Kommo-o",
-    "set": "30th Celebration",
-    "cardNumber": "143/128",
-    "priceCents": 96,
-    "graded": false,
-    "grade": "",
-    "gradingCompany": "",
-    "images": [
-      "../../images/pokemon/717621.jpg"
-    ],
-    "status": "Public"
-  },
-  {
     "id": "716465",
     "name": "Mew ex",
     "set": "30th Celebration",
     "cardNumber": "066/128",
-    "priceCents": 80,
+    "priceCents": 90,
     "graded": false,
     "grade": "",
     "gradingCompany": "",
@@ -1232,44 +1218,16 @@ var GALLERY_DATA = [
     "status": "Public"
   },
   {
-    "id": "712951",
-    "name": "Pikachu ex",
+    "id": "717621",
+    "name": "Kommo-o",
     "set": "30th Celebration",
-    "cardNumber": "053/128",
-    "priceCents": 68,
+    "cardNumber": "143/128",
+    "priceCents": 86,
     "graded": false,
     "grade": "",
     "gradingCompany": "",
     "images": [
-      "../../images/pokemon/712951.jpg"
-    ],
-    "status": "Public"
-  },
-  {
-    "id": "696677",
-    "name": "Sylveon ex",
-    "set": "30th Celebration",
-    "cardNumber": "071/128",
-    "priceCents": 65,
-    "graded": false,
-    "grade": "",
-    "gradingCompany": "",
-    "images": [
-      "../../images/pokemon/696677.jpg"
-    ],
-    "status": "Public"
-  },
-  {
-    "id": "712939",
-    "name": "Pikachu",
-    "set": "30th Celebration",
-    "cardNumber": "032/128",
-    "priceCents": 64,
-    "graded": false,
-    "grade": "",
-    "gradingCompany": "",
-    "images": [
-      "../../images/pokemon/712939.jpg"
+      "../../images/pokemon/717621.jpg"
     ],
     "status": "Public"
   },
@@ -1278,7 +1236,7 @@ var GALLERY_DATA = [
     "name": "Pikachu ex",
     "set": "30th Celebration",
     "cardNumber": "054/128",
-    "priceCents": 62,
+    "priceCents": 68,
     "graded": false,
     "grade": "",
     "gradingCompany": "",
@@ -1292,7 +1250,7 @@ var GALLERY_DATA = [
     "name": "Mewtwo ex",
     "set": "30th Celebration",
     "cardNumber": "064/128",
-    "priceCents": 62,
+    "priceCents": 67,
     "graded": false,
     "grade": "",
     "gradingCompany": "",
@@ -1302,11 +1260,53 @@ var GALLERY_DATA = [
     "status": "Public"
   },
   {
+    "id": "712951",
+    "name": "Pikachu ex",
+    "set": "30th Celebration",
+    "cardNumber": "053/128",
+    "priceCents": 66,
+    "graded": false,
+    "grade": "",
+    "gradingCompany": "",
+    "images": [
+      "../../images/pokemon/712951.jpg"
+    ],
+    "status": "Public"
+  },
+  {
+    "id": "712939",
+    "name": "Pikachu",
+    "set": "30th Celebration",
+    "cardNumber": "032/128",
+    "priceCents": 63,
+    "graded": false,
+    "grade": "",
+    "gradingCompany": "",
+    "images": [
+      "../../images/pokemon/712939.jpg"
+    ],
+    "status": "Public"
+  },
+  {
+    "id": "696677",
+    "name": "Sylveon ex",
+    "set": "30th Celebration",
+    "cardNumber": "071/128",
+    "priceCents": 61,
+    "graded": false,
+    "grade": "",
+    "gradingCompany": "",
+    "images": [
+      "../../images/pokemon/696677.jpg"
+    ],
+    "status": "Public"
+  },
+  {
     "id": "696834",
     "name": "Espeon ex",
     "set": "30th Celebration",
     "cardNumber": "070/128",
-    "priceCents": 52,
+    "priceCents": 54,
     "graded": false,
     "grade": "",
     "gradingCompany": "",
@@ -1320,7 +1320,7 @@ var GALLERY_DATA = [
     "name": "Pikachu",
     "set": "30th Celebration",
     "cardNumber": "048/128",
-    "priceCents": 46,
+    "priceCents": 52,
     "graded": false,
     "grade": "",
     "gradingCompany": "",
@@ -1334,7 +1334,7 @@ var GALLERY_DATA = [
     "name": "Pikachu",
     "set": "30th Celebration",
     "cardNumber": "028/128",
-    "priceCents": 46,
+    "priceCents": 52,
     "graded": false,
     "grade": "",
     "gradingCompany": "",
@@ -1344,25 +1344,11 @@ var GALLERY_DATA = [
     "status": "Public"
   },
   {
-    "id": "716448",
-    "name": "Fuecoco ex",
-    "set": "30th Celebration",
-    "cardNumber": "015/128",
-    "priceCents": 46,
-    "graded": false,
-    "grade": "",
-    "gradingCompany": "",
-    "images": [
-      "../../images/pokemon/716448.jpg"
-    ],
-    "status": "Public"
-  },
-  {
     "id": "712948",
     "name": "Pikachu",
     "set": "30th Celebration",
     "cardNumber": "044/128",
-    "priceCents": 45,
+    "priceCents": 50,
     "graded": false,
     "grade": "",
     "gradingCompany": "",
@@ -1372,53 +1358,11 @@ var GALLERY_DATA = [
     "status": "Public"
   },
   {
-    "id": "712941",
-    "name": "Pikachu",
-    "set": "30th Celebration",
-    "cardNumber": "034/128",
-    "priceCents": 44,
-    "graded": false,
-    "grade": "",
-    "gradingCompany": "",
-    "images": [
-      "../../images/pokemon/712941.jpg"
-    ],
-    "status": "Public"
-  },
-  {
-    "id": "696682",
-    "name": "Pikachu",
-    "set": "30th Celebration",
-    "cardNumber": "047/128",
-    "priceCents": 44,
-    "graded": false,
-    "grade": "",
-    "gradingCompany": "",
-    "images": [
-      "../../images/pokemon/696682.jpg"
-    ],
-    "status": "Public"
-  },
-  {
-    "id": "712934",
-    "name": "Pikachu",
-    "set": "30th Celebration",
-    "cardNumber": "023/128",
-    "priceCents": 41,
-    "graded": false,
-    "grade": "",
-    "gradingCompany": "",
-    "images": [
-      "../../images/pokemon/712934.jpg"
-    ],
-    "status": "Public"
-  },
-  {
     "id": "716312",
     "name": "Pikachu",
     "set": "30th Celebration",
     "cardNumber": "031/128",
-    "priceCents": 39,
+    "priceCents": 47,
     "graded": false,
     "grade": "",
     "gradingCompany": "",
@@ -1428,16 +1372,16 @@ var GALLERY_DATA = [
     "status": "Public"
   },
   {
-    "id": "712949",
+    "id": "712941",
     "name": "Pikachu",
     "set": "30th Celebration",
-    "cardNumber": "049/128",
-    "priceCents": 38,
+    "cardNumber": "034/128",
+    "priceCents": 47,
     "graded": false,
     "grade": "",
     "gradingCompany": "",
     "images": [
-      "../../images/pokemon/712949.jpg"
+      "../../images/pokemon/712941.jpg"
     ],
     "status": "Public"
   },
@@ -1446,7 +1390,7 @@ var GALLERY_DATA = [
     "name": "Pikachu",
     "set": "30th Celebration",
     "cardNumber": "029/128",
-    "priceCents": 37,
+    "priceCents": 45,
     "graded": false,
     "grade": "",
     "gradingCompany": "",
@@ -1456,11 +1400,67 @@ var GALLERY_DATA = [
     "status": "Public"
   },
   {
+    "id": "712934",
+    "name": "Pikachu",
+    "set": "30th Celebration",
+    "cardNumber": "023/128",
+    "priceCents": 44,
+    "graded": false,
+    "grade": "",
+    "gradingCompany": "",
+    "images": [
+      "../../images/pokemon/712934.jpg"
+    ],
+    "status": "Public"
+  },
+  {
+    "id": "696682",
+    "name": "Pikachu",
+    "set": "30th Celebration",
+    "cardNumber": "047/128",
+    "priceCents": 43,
+    "graded": false,
+    "grade": "",
+    "gradingCompany": "",
+    "images": [
+      "../../images/pokemon/696682.jpg"
+    ],
+    "status": "Public"
+  },
+  {
+    "id": "712949",
+    "name": "Pikachu",
+    "set": "30th Celebration",
+    "cardNumber": "049/128",
+    "priceCents": 41,
+    "graded": false,
+    "grade": "",
+    "gradingCompany": "",
+    "images": [
+      "../../images/pokemon/712949.jpg"
+    ],
+    "status": "Public"
+  },
+  {
+    "id": "716448",
+    "name": "Fuecoco ex",
+    "set": "30th Celebration",
+    "cardNumber": "015/128",
+    "priceCents": 41,
+    "graded": false,
+    "grade": "",
+    "gradingCompany": "",
+    "images": [
+      "../../images/pokemon/716448.jpg"
+    ],
+    "status": "Public"
+  },
+  {
     "id": "712940",
     "name": "Pikachu",
     "set": "30th Celebration",
     "cardNumber": "033/128",
-    "priceCents": 32,
+    "priceCents": 40,
     "graded": false,
     "grade": "",
     "gradingCompany": "",
